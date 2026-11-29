@@ -33,7 +33,8 @@ function App() {
         setResults([]);
 
         try {
-
+            console.log("Frontend Origin:", window.location.origin);
+            console.log("Backend URL:", API_URL);
             // Test 1: API connectivity
             try {
                 const response = await axios.get(
